@@ -1,2 +1,2 @@
-Angular
-Ngrx
+* Angular
+* Ngrx
