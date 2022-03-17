@@ -10,6 +10,7 @@ users : { username, age, password}
 ## f2-quizzes
   1. logged-user should be able to create quiz/ quizzes
   1. quiz will be saved to database 
+  1. all quizzes will be accessible to authenticated users
 
 quizzes : { name, [questions]}
 
