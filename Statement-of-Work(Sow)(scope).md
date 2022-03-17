@@ -12,6 +12,7 @@ users : { username, age, password}
   1. quiz will be saved to database 
 
 quizzes : { name, [questions]}
+
 questions: { question, [{option, isCorrect}] }
 
 ## f3-players
