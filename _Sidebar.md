@@ -1,1 +1,1 @@
-[Sow](https://github.com/mean-stack-apprentices/ALJS-Kahoot/wiki/Statement-of-Work(Sow)(scope))
+[Sow](https://github.com/mean-stack-apprentices/AJLS-Kahoot.wiki.git)
