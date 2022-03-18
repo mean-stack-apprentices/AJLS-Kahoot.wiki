@@ -1,1 +1,1 @@
-steps to setup and run the project
+steps on how to setup and run the project
