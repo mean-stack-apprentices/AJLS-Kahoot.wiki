@@ -1,7 +1,7 @@
 ## f1-users
 
 1. users should be able to login
-1. users will be saved to db
+1. users will be saved to db(signup)
 1. users will auth with token
 1. Only logged-in user can start game and become host
 
