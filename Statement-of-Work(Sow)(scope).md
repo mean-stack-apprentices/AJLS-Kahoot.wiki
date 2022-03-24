@@ -16,4 +16,5 @@ quizzes : { name, [questions]}
 
 questions: { question, [{option, isCorrect}] }
 
-## f3-players
+## f3-game
+
