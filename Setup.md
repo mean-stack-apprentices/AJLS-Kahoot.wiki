@@ -4,12 +4,8 @@ Steps on how to setup and run the project
 * add MONGO_URI = http:mongodb://localhost:27017/nameOfDatabse
 * add ACCESS_TOKEN_SECRET = 123hfjd(any random string)
 * to generate secure random token in node.js, these are the steps:-
-  1. In server.ts, `import crypto from 'crypto'` 
-  2. Add function, 
-     `crypto.randomBytes(48, function(err: Error | null , buffer: Buffer) {
-          var token = buffer.toString('hex');
-          console.log(token);
-      });`
+  1. In server terminal, type `node` 
+  2. then, `require('crypto').randomBytes(48).toString('hex')`
       
 
 
